@@ -1,7 +1,6 @@
 # SAE_Grenade
 Site internet UNESCO Grenade
 
-🧠 Votre workflow pourrait donc être
 🟢 Début du cours
 git switch main
 git pull origin main

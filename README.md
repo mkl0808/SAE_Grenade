@@ -39,17 +39,6 @@ ma-branche ───────→ main
 
 Vous vérifiez le code → Merge pull request.
 
-⭐ Et je vous recommande une règle importante pour votre groupe
-Ne travaillez pas directement sur main.
+⭐ Ne travaillez pas directement sur main.
 
-Faites plutôt :
 
-                 ┌── branche-Alice
-                 │
-main ────────────┼── branche-Bob
-                 │
-                 └── branche-Toi
-
-Puis Pull Request → main quand une fonctionnalité est prête.
-
-Ça vous permettra de travailler à plusieurs sans que chacun risque de casser directement la version principale du site.

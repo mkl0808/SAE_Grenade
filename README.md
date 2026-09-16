@@ -2,17 +2,20 @@
 Site internet UNESCO Grenade
 
 🟢 Début du cours
+
 git switch main
 git pull origin main
 git switch ma-branche
 git merge main
 
 🔵 Je travaille
+
 Je code...
 Je code...
 Je code...
 
 🟠 Fin du cours
+
 git add -A
 git commit -m "Description de mes modifications"
 git push origin ma-branche

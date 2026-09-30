@@ -1,0 +1,26 @@
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Fichiers de cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Variables d'environnement et secrets
+.env
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+<<<<<<< HEAD
+.idea/
+
+# Base de données locale de test (à décommenter si vous ne souhaitez pas la versionner)
+# *.db
+# *.sqlite3
+=======
+.idea/
+>>>>>>> main

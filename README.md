@@ -1,5 +1,8 @@
 # SAE_Grenade
 
+Équipe
+Mickaël Mai--Emery, Dorian Perche, Jules Desponges-Martin, Flavien Onno, Guillaume Lefranc.
+
 Lien Notion (diagramme de Gantt) : https://app.notion.com/p/2485c8b95f7b45329cf344bc2db5f55c?v=2992df0788814e7e921ad1707438eafe&source=copy_link
 
 Site internet UNESCO Grenade

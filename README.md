@@ -1,5 +1,3 @@
-# SAE_Grenade
-
 Équipe : 
 
 Mickaël Mai--Emery, Dorian Perche, Jules Desponges-Martin, Flavien Onno, Guillaume Lefranc.
@@ -47,5 +45,3 @@ ma-branche ───────→ main
 Vous vérifiez le code → Merge pull request.
 
 ⭐ Ne travaillez pas directement sur main.
-
-
